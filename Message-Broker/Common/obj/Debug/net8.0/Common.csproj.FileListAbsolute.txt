@@ -1,0 +1,12 @@
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\bin\Debug\net8.0\Common.deps.json
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\bin\Debug\net8.0\Common.dll
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\bin\Debug\net8.0\Common.pdb
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.sourcelink.json
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.dll
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\refint\Common.dll
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\Common.pdb
+D:\UniverLaburi\Semestrul 7\Lab-1-PAD\Message-Broker\Common\obj\Debug\net8.0\ref\Common.dll
